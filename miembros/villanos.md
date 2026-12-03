@@ -6,6 +6,8 @@
 4. Joker
 5. Harley Quinn
 6. Darkside
+7. Deathsthorke
+8. Bane
 
 # Notas
 
