@@ -5,7 +5,7 @@
 ![Licencia](https://img.shields.io/github/license/fer17852005/legion-del-mal&cacheSeconds=60)
 
 
-# 🦹‍♂️ La Legión del Mal - Desde Remoto
+# 🦹‍♂️ La Legión del Mal - Desde Remoto y Local
 
 ![Estático](https://img.shields.io/badge/Legion--del--Mal-Ultima--Versión-blue)
 
