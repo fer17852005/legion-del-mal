@@ -1,6 +1,6 @@
 ## Spiderman
 
-Spiderman es Superheroe
+Spiderman es Superheroe que dispara tela de araña y es muy agil
 
 ## Enemigos
 
