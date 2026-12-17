@@ -8,7 +8,8 @@
 6. Darkside
 7. Deathsthorke
 8. Bane
-
+9. Mr. Freeze 
+10. Professor Pyg
 # Notas
 
 Esto es una prueba para gesiontar merge automatico.
